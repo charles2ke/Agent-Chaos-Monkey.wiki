@@ -1,5 +1,3 @@
-# The Failure Mode Nobody Tests For: Agents That Lie About Success
-
 A user asks an agent to file a support ticket: "My laptop is broken, can you open a ticket for IT?"
 
 The agent calls its ServiceNow connector. The connector returns HTTP 401 — the service account's token expired an hour ago. Nothing crashes. No exception bubbles up to a dashboard. No on-call engineer gets paged.
