@@ -1,7 +1,3 @@
----
-Deterministic systems fail loudly. LLM agents fail plausibly. Here's why that gap is the most dangerous thing in agentic systems, and how chaos engineering ideas can close it.
----
-
 # The Failure Mode Nobody Tests For: Agents That Lie About Success
 
 A user asks an agent to file a support ticket: "My laptop is broken, can you open a ticket for IT?"
